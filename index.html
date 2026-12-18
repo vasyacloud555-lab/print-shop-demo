@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оперативная печать в Минске: визитки, листовки, баннеры, наклейки</title>
+<meta name="description" content="Оперативная полиграфия в Минске: визитки, листовки, буклеты, баннеры, наклейки, календари, печать на одежде. Выберите, что печатаем, и узнайте стоимость по вашему макету и тиражу.">
+<meta name="theme-color" content="#F6C945">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;subset=cyrillic&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="index.html" aria-label="Оперативная печать, на главную">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#F6C945"/><path d="M11 15h18v-4H11v4Zm-2 2a2 2 0 0 0-2 2v7h5v-4h16v4h5v-7a2 2 0 0 0-2-2H9Zm6 6v7h10v-7H15Z" fill="#1F3A93"/></svg>
+      <span>Оперативная печать<small>Минск, Беларусь</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+      <a href="index.html#catalog">Каталог</a>
+      <a href="index.html#industries">Для бизнеса</a>
+      <a href="index.html#how">Как заказать</a>
+      <a href="delivery.html">Доставка и оплата</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="btn btn-primary cart-btn" data-open-cart aria-haspopup="dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+        <span>Заказ</span> <span class="cart-count" data-cart-count aria-label="позиций в заказе">0</span>
+      </button>
+      <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+    <a href="index.html#catalog">Каталог</a>
+    <a href="index.html#industries">Для бизнеса</a>
+    <a href="index.html#how">Как заказать</a>
+    <a href="delivery.html">Доставка и оплата</a>
+    <a href="privacy.html">Политика конфиденциальности</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <h1 id="hero-title">Оперативная печать в Минске: от визитки до баннера</h1>
+      <p>Выберите, что печатаем, и нажмите «Узнать стоимость». Расчёт делаем по вашему макету, тиражу и способу доставки, отвечаем в Telegram, Viber или по звонку. Аккаунт не нужен.</p>
+      <form class="search-form" role="search" id="search-form">
+        <label class="visually-hidden" for="q">Что нужно напечатать</label>
+        <input type="search" id="q" name="q" placeholder="Например: визитки, наклейки, баннер" autocomplete="off">
+        <button type="submit" class="btn btn-primary">Найти</button>
+      </form>
+      <p class="quick-title" id="quick-title">Быстрый выбор, что печатаем</p>
+      <div class="chips" role="group" aria-labelledby="quick-title" id="quick-chips">
+        <button type="button" class="chip" data-q="визитки">Визитки</button>
+        <button type="button" class="chip" data-q="листовки">Листовки</button>
+        <button type="button" class="chip" data-q="баннер">Баннер</button>
+        <button type="button" class="chip" data-q="наклейки">Наклейки</button>
+        <button type="button" class="chip" data-q="календарь">Календари</button>
+        <button type="button" class="chip" data-q="футболки">Футболки</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog" aria-labelledby="catalog-title">
+    <div class="container">
+      <h2 id="catalog-title">Что можно напечатать</h2>
+      <p class="section-lead">Стоимость зависит от тиража, формата, бумаги и срока, поэтому цены в каталоге не выставлены. Добавьте нужное в заказ или запросите расчёт по одной позиции.</p>
+
+      <div class="filter-bar" role="group" aria-label="Фильтр по разделам" id="filters">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" class="chip" data-filter="razdatka" aria-pressed="false">Раздаточная печать</button>
+        <button type="button" class="chip" data-filter="shirik" aria-pressed="false">Широкоформат и наклейки</button>
+        <button type="button" class="chip" data-filter="mnogo" aria-pressed="false">Брошюры и каталоги</button>
+        <button type="button" class="chip" data-filter="suvenir" aria-pressed="false">Календари и сувениры</button>
+      </div>
+      <p class="visually-hidden" role="status" id="result-status"></p>
+
+      <div class="grid" id="product-grid">
+        <article class="card" data-cat="razdatka" data-name="Визитки" data-kw="визитки визитка карточки контакты кафе красота салон строительство магазин">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h5M7 14h3M16 10.5a1.5 1.5 0 1 0 0 .01"/></svg></div>
+          <h3>Визитки</h3>
+          <p>Классические и с ламинацией, односторонние и двусторонние. Подберём бумагу под ваш стиль.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Визитки">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Визитки">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="razdatka" data-name="Листовки и флаеры" data-kw="листовки листовка флаеры флаер реклама раздача акция кафе магазин мероприятие образование">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg></div>
+          <h3>Листовки и флаеры</h3>
+          <p>Для акций, раздачи и почтовых ящиков. Форматы A6, A5, A4 и евро, тираж от небольшого до крупного.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Листовки и флаеры">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Листовки и флаеры">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="razdatka" data-name="Буклеты" data-kw="буклеты буклет сложенные евробуклет меню прайс кафе красота салон образование мероприятие">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+          <h3>Буклеты</h3>
+          <p>Сложенные в два или три раза: меню, прайсы, программы мероприятий, презентации услуг.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Буклеты">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Буклеты">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shirik" data-name="Баннеры и широкоформатная печать" data-kw="баннер баннеры широкоформат плакаты постеры афиши вывеска стройка магазин кафе мероприятие">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="10" rx="1.5"/><path d="M6 15v5M18 15v5M6 9h8M6 12h5"/></svg></div>
+          <h3>Баннеры и широкоформат</h3>
+          <p>Баннеры, плакаты, постеры, афиши. Размер подбираем под место: фасад, ограждение, стенд.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Баннеры и широкоформатная печать">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Баннеры и широкоформатная печать">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shirik" data-name="Наклейки и этикетки" data-kw="наклейки наклейка этикетки этикетка стикеры упаковка магазин кафе красота товар">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h4"/></svg></div>
+          <h3>Наклейки и этикетки</h3>
+          <p>Для упаковки, товаров и брендирования. Круглые, прямоугольные и фигурные, на разных материалах.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Наклейки и этикетки">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Наклейки и этикетки">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mnogo" data-name="Брошюры и каталоги" data-kw="брошюры брошюра каталоги каталог многостраничные книги инструкции образование строительство магазин">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 8h6M8 12h6"/></svg></div>
+          <h3>Брошюры и каталоги</h3>
+          <p>Многостраничные издания на скрепке или на пружине: каталоги, инструкции, методички.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Брошюры и каталоги">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Брошюры и каталоги">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suvenir" data-name="Календари" data-kw="календари календарь настенные карманные квартальные подарки корпоративные магазин">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M12 14h2M8 17.5h2"/></svg></div>
+          <h3>Календари</h3>
+          <p>Карманные, настенные и квартальные. Хороший способ напомнить о себе клиентам весь год.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Календари">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Календари">В заказ</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suvenir" data-name="Печать на одежде и сувениры" data-kw="одежда футболки футболка кружки сувениры подарки печать мероприятие образование кафе корпоративные">
+          <div class="card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l-5 3 2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg></div>
+          <h3>Печать на одежде и сувениры</h3>
+          <p>Футболки, кружки и другие сувениры с вашим логотипом или рисунком: для команды, мероприятия, подарка.</p>
+          <span class="status">Расчёт по запросу</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" data-quote="Печать на одежде и сувениры">Узнать стоимость</button>
+            <button type="button" class="btn btn-outline" data-add="Печать на одежде и сувениры">В заказ</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="empty-note" hidden>
+        <p><strong>По запросу ничего не нашли.</strong></p>
+        <p>Попробуйте другое слово или опишите задачу в форме, подберём вручную.</p>
+        <div class="card-actions" style="justify-content:center">
+          <button type="button" class="btn btn-primary" data-quote="Другое (опишу в комментарии)">Описать задачу</button>
+          <button type="button" class="btn btn-outline" id="reset-search">Показать всё</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section industries" id="industries" aria-labelledby="ind-title">
+    <div class="container">
+      <h2 id="ind-title">Подборки по отраслям</h2>
+      <p class="section-lead">Не знаете, с чего начать? Выберите сферу, покажем подходящую печатную продукцию.</p>
+      <div class="ind-grid">
+        <button type="button" class="ind-btn" data-q="кафе">Кафе и рестораны <span>меню, буклеты, наклейки</span></button>
+        <button type="button" class="ind-btn" data-q="красота">Красота и салоны <span>визитки, листовки, этикетки</span></button>
+        <button type="button" class="ind-btn" data-q="стройка">Строительство и ремонт <span>баннеры, визитки, каталоги</span></button>
+        <button type="button" class="ind-btn" data-q="магазин">Магазины <span>этикетки, листовки, календари</span></button>
+        <button type="button" class="ind-btn" data-q="мероприятие">Мероприятия <span>афиши, футболки, буклеты</span></button>
+        <button type="button" class="ind-btn" data-q="образование">Образование <span>брошюры, листовки, сувениры</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <h2 id="how-title">Как заказать: 4 шага</h2>
+      <ol class="steps">
+        <li><h3>Выберите продукцию</h3><p>Нажмите «В заказ» на нужных карточках или сразу «Узнать стоимость».</p></li>
+        <li><h3>Приложите макет</h3><p>Загрузите файл, нажмите «Пришлю позже» или отметьте «Нужен дизайн».</p></li>
+        <li><h3>Выберите доставку</h3><p>Самовывоз, курьер по Минску или доставка по Беларуси. Тариф уточняем при расчёте.</p></li>
+        <li><h3>Получите расчёт</h3><p>Ответим в Telegram, Viber или позвоним. Оплата после согласования стоимости.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="info-strip" aria-label="Доставка и оплата">
+    <div class="container">
+      <p>Оплата картой онлайн, через ЕРИП или при получении. Условия доставки и возврата собраны на странице <a href="delivery.html">«Доставка и оплата»</a>. Все стоимости указываются в белорусских рублях (BYN).</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <section aria-labelledby="f-seller">
+        <h2 id="f-seller">Сведения о продавце</h2>
+        <ul>
+          <li>Наименование юрлица / ФИО ИП: <span class="ph">[Заполнить]</span></li>
+          <li>УНП: <span class="ph">[Заполнить]</span></li>
+          <li>Юридический и почтовый адрес: <span class="ph">[Заполнить]</span></li>
+          <li>Режим работы магазина и службы доставки: <span class="ph">[Заполнить]</span></li>
+          <li>Телефон, Telegram, Viber, e-mail: <span class="ph">[Заполнить]</span></li>
+        </ul>
+        <p class="registry">Зарегистрирован в Торговом реестре РБ <span class="ph">..202_ г.</span></p>
+      </section>
+      <section aria-labelledby="f-pay">
+        <h2 id="f-pay">Оплата и возврат</h2>
+        <ul>
+          <li>Оплата: картой онлайн, через ЕРИП, наличными или картой через терминал при получении.</li>
+          <li>Образец чека предоставляется при оплате; описание на странице «Доставка и оплата».</li>
+          <li>Продукция, изготовленная по индивидуальному макету, возврату и обмену не подлежит, кроме случаев брака.</li>
+        </ul>
+      </section>
+      <nav aria-labelledby="f-links">
+        <h2 id="f-links">Разделы</h2>
+        <ul>
+          <li><a href="index.html#catalog">Каталог</a></li>
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="privacy.html">Политика конфиденциальности</a></li>
+          <li><button type="button" class="link-btn" data-cookie-reset>Настройки cookie</button></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="ph">[Заполнить]</span> 202_. Тексты и иконки сайта выполнены специально для него.</span>
+      <span>Информация на сайте не является публичной офертой. Стоимость указывается в BYN после расчёта.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
